@@ -52,19 +52,19 @@ class HypopgWindowsRegressionTests(unittest.TestCase):
         self.assertIn("needs: [authorize, watch_candidate]", original)
         self.assertIn("dry_run: false", original)
         self.assertIn(
-            "operator-update-auto.yml@3e5300afa99b99ea8c11be2a6ef75c994d708c28",
+            "operator-update-auto.yml@cb49d4a1628cb1ed4ba95d5204db7d15fcc6f485",
             original)
         # The schedule-only callers use the protected central SHAs.
         self.assertIn(
-            "check-extension-updates.yml@3e5300afa99b99ea8c11be2a6ef75c994d708c28",
+            "check-extension-updates.yml@cb49d4a1628cb1ed4ba95d5204db7d15fcc6f485",
             original)
         self.assertIn(
-            "candidate-update.yml@3e5300afa99b99ea8c11be2a6ef75c994d708c28",
+            "candidate-update.yml@cb49d4a1628cb1ed4ba95d5204db7d15fcc6f485",
             original)
         self.assertNotIn(
             "operator-update-auto.yml@9ec4dde0b6defabc10cf3527c06cb69c13e5a7ff",
             original)
-        self.assertIn("detector_sha: 3e5300afa99b99ea8c11be2a6ef75c994d708c28",
+        self.assertIn("detector_sha: cb49d4a1628cb1ed4ba95d5204db7d15fcc6f485",
                       original)
         self.assertIn("candidate_attested_build:", original)
         self.assertIn("candidate_signed_audit:", original)
@@ -87,7 +87,7 @@ class HypopgWindowsRegressionTests(unittest.TestCase):
         self.assertIn("candidate_attested_build:", contents)
         self.assertIn("candidate_signed_audit:", contents)
         self.assertIn(
-            "operator-update-auto.yml@3e5300afa99b99ea8c11be2a6ef75c994d708c28",
+            "operator-update-auto.yml@cb49d4a1628cb1ed4ba95d5204db7d15fcc6f485",
             contents)
     def test_version_independent_windows_pipeline(self):
         scripts = ROOT / "windows" / "ci"
